@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 20px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Gestalt: separação clara por grupos */
+fieldset {
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+/* Labels consistentes: redução da carga cognitiva */
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+/* Botão primário com contraste acentuado */
+.btn-primary {
+  background-color: #007BFF;
+  color: white;
+  font-size: 16px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Erros com redundância visual (cor + texto) */
+.erro {
+  color: #b00020;
+  font-weight: bold;
+  margin-top: 10px;
+}

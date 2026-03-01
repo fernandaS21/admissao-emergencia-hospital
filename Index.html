@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Admissão de Emergência</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Foco e Atenção: sem menus complexos, apenas o formulário -->
+  <main>
+    <h1>Cadastro de Paciente - Emergência</h1>
+
+    <!-- Gestalt e Percepção: agrupamento por seções -->
+    <form id="admissaoForm">
+
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" required>
+
+        <label for="cpf">CPF:</label>
+        <!-- Memória e Chunking: máscara aplicada via JS -->
+        <input type="text" id="cpf" name="cpf" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contato de Emergência</legend>
+        <label for="contatoNome">Nome do Contato:</label>
+        <input type="text" id="contatoNome" name="contatoNome" required>
+
+        <label for="telefone">Telefone:</label>
+        <!-- Memória e Chunking: máscara aplicada via JS -->
+        <input type="text" id="telefone" name="telefone" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Condição Médica Rápida</legend>
+        <label for="sintomas">Sintomas Iniciais:</label>
+        <textarea id="sintomas" name="sintomas" rows="3" required></textarea>
+      </fieldset>
+
+      <!-- Uso eficiente de cores e contraste: botão primário destacado -->
+      <button type="submit" class="btn-primary">Confirmar Admissão</button>
+
+      <!-- Mensagens de erro com redundância visual -->
+      <div id="mensagemErro" class="erro" aria-live="polite"></div>
+    </form>
+  </main>
+</body>
+</html>
